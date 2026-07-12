@@ -25,9 +25,9 @@
 - В данный момент активно развиваюсь в направлении ML-инженера.
 - Осваиваю сферу NLP и deep learning.
 - Пишу Backend на Python (Django,FastAPI).
-- Пишу Frontend на Streamlit.
-- Пишу веб сайты, Telegram Mini app на HTML,CSS,JS и Python.
-- Разрабатываю приложения на Flutter.
+- Пишу Frontend на Streamlit, React.
+- Пишу веб сайты, Telegram Mini app на React и Python.
+- Разрабатываю приложения на Dart,Flutter.
 - Связаться со мной можно через мой Telegram: [![tg](https://img.shields.io/badge/telegram-black?logo=telegram&logoColor=white&style=for-the-badge)](https://t.me/Insensitivedx)
 
 ---
